@@ -12,8 +12,8 @@ github.com/golang/snappy v1.0.0/go.mod h1:/XxbfmMg8lxefKM7IXC3fBNl/7bRcc72aCRzEW
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
 github.com/google/go-cmp v0.7.0/go.mod h1:pXiqmnSA92OHEEa9HXL2W4E7lf9JzCmGVUdgjX3N/iU=
 github.com/google/gofuzz v1.0.0/go.mod h1:dBl0BpW6vV/+mYPU4Po3pmUjxk6FQPldtuIdl/M65Eg=
-github.com/gospider007/cmd v0.0.0-20261215060648-5d5af4ff80f3 h1:+Dq+TgUpJ6bsVROXMFJNrCbJihwDdDwJ3NhvY7MuFBw=
-github.com/gospider007/cmd v0.0.0-20261215060648-5d5af4ff80f3/go.mod h1:dmhzS+bJqr6lvw+x0dZYODSyiY0Bt9x69dZKulHRcyQ=
+github.com/gospider007/cmd v0.0.0-20261215060724-789aa7373d6d h1:pk++RY0C1RbbyaWIQMaAMYA1mWKF1vQZx4WDc0/LE8E=
+github.com/gospider007/cmd v0.0.0-20261215060724-789aa7373d6d/go.mod h1:o137OPcve9hwXUUk0HyRgczky0OxShOjoIZmx/e5qXs=
 github.com/gospider007/conf v0.0.0-20261215060646-4b9143bca7ec h1:r3RoMieDfB4h7hfIxSSvf3H0r5Jl4GMMDb4e8b8+m6A=
 github.com/gospider007/conf v0.0.0-20261215060646-4b9143bca7ec/go.mod h1:Ob0RHDgl8zc6kIlilTA3jhtUBmgztnqwJ/aDkIPR4cg=
 github.com/gospider007/gson v0.0.0-20261215060648-f32e6ab4ed9a h1:vt8USvInGQS1U1WYH0udpS270Yrn9ma1JrwOKpZ4Q6k=

@@ -3,7 +3,7 @@ module gitee.com/baixudong/readability
 go 1.27.0
 
 require (
-	github.com/gospider007/cmd v0.0.0-20261215060648-5d5af4ff80f3
+	github.com/gospider007/cmd v0.0.0-20261215060724-789aa7373d6d
 	github.com/gospider007/gson v0.0.0-20261215060648-f32e6ab4ed9a
 )
 

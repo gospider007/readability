@@ -3,15 +3,15 @@ module gitee.com/baixudong/readability
 go 1.27.0
 
 require (
-	github.com/gospider007/cmd v0.0.0-20261223055617-4fc536e215f3
-	github.com/gospider007/gson v0.0.0-20261223055617-0ad6138daa02
+	github.com/gospider007/cmd v0.0.0-20261223055708-9acd59c56344
+	github.com/gospider007/gson v0.0.0-20261223055708-73a1c7aa356d
 )
 
 require (
 	github.com/andybalholm/brotli v1.3.0 // indirect
 	github.com/creack/pty v1.1.24 // indirect
 	github.com/golang/snappy v1.0.0 // indirect
-	github.com/gospider007/conf v0.0.0-20261215060646-4b9143bca7ec // indirect
+	github.com/gospider007/conf v0.0.0-20261223055706-00522a8debfb // indirect
 	github.com/gospider007/kinds v0.0.0-20260824054539-a612e386b5ac // indirect
 	github.com/gospider007/re v0.0.0-20260824054539-32823144d328 // indirect
 	github.com/gospider007/tools v0.0.0-20261223055615-b40152754f66 // indirect

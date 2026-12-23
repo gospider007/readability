@@ -3,8 +3,8 @@ module gitee.com/baixudong/readability
 go 1.27.0
 
 require (
-	github.com/gospider007/cmd v0.0.0-20261215060724-789aa7373d6d
-	github.com/gospider007/gson v0.0.0-20261215060648-f32e6ab4ed9a
+	github.com/gospider007/cmd v0.0.0-20261223055617-4fc536e215f3
+	github.com/gospider007/gson v0.0.0-20261223055617-0ad6138daa02
 )
 
 require (
@@ -14,7 +14,7 @@ require (
 	github.com/gospider007/conf v0.0.0-20261215060646-4b9143bca7ec // indirect
 	github.com/gospider007/kinds v0.0.0-20260824054539-a612e386b5ac // indirect
 	github.com/gospider007/re v0.0.0-20260824054539-32823144d328 // indirect
-	github.com/gospider007/tools v0.0.0-20261215060554-dcd477ad1b9d // indirect
+	github.com/gospider007/tools v0.0.0-20261223055615-b40152754f66 // indirect
 	github.com/json-iterator/go v1.1.12 // indirect
 	github.com/klauspost/compress v1.21.0 // indirect
 	github.com/klauspost/cpuid/v2 v2.4.2 // indirect

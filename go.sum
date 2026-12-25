@@ -12,12 +12,12 @@ github.com/golang/snappy v1.0.0/go.mod h1:/XxbfmMg8lxefKM7IXC3fBNl/7bRcc72aCRzEW
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
 github.com/google/go-cmp v0.7.0/go.mod h1:pXiqmnSA92OHEEa9HXL2W4E7lf9JzCmGVUdgjX3N/iU=
 github.com/google/gofuzz v1.0.0/go.mod h1:dBl0BpW6vV/+mYPU4Po3pmUjxk6FQPldtuIdl/M65Eg=
-github.com/gospider007/cmd v0.0.0-20261223055739-18b00b3500cd h1:hu50FhfiR+PJ7Ldy/59Nz9FQWycaWAf+OWodZkfudoc=
-github.com/gospider007/cmd v0.0.0-20261223055739-18b00b3500cd/go.mod h1:0WVZEbwVH2aI/oln8fMw+6u4/CJhiSUynCRlBRRJz9M=
+github.com/gospider007/cmd v0.0.0-20261225024756-11788f9f3b0c h1:vVOZo19IUnyeZd5g9mm8hAkEc+89qemn5x7T8NWeS3U=
+github.com/gospider007/cmd v0.0.0-20261225024756-11788f9f3b0c/go.mod h1:YYzqSLWgUe9WPi+4O2rO1VK1evnC3r+GY1eiH4Bo2U4=
 github.com/gospider007/conf v0.0.0-20261223055706-00522a8debfb h1:999HLD24AT+Bhz6saTPzKUAWSPy2eDhchGEO/QmG9rU=
 github.com/gospider007/conf v0.0.0-20261223055706-00522a8debfb/go.mod h1:j+4S47v1rv2kDXDHNL1Z9anmUzkTAtFfG+UJZP3NgBg=
-github.com/gospider007/gson v0.0.0-20261223055708-73a1c7aa356d h1:nYM4J4+rn8mXBZRjkKeYD8PXJ+N6ED2FEJwxzSA1T9o=
-github.com/gospider007/gson v0.0.0-20261223055708-73a1c7aa356d/go.mod h1:MitSyZMTTbNf61Et//0mkflPp+6YAzVnNCdunbnyZos=
+github.com/gospider007/gson v0.0.0-20261225024810-e98f1ab5c3eb h1:HeIxBANxcWGKVfEBT9lNsHI6lPPkaU+m/xlmFq90WwQ=
+github.com/gospider007/gson v0.0.0-20261225024810-e98f1ab5c3eb/go.mod h1:8ZhnU3ilum79xqYp02b0tfIrBIqknwWT7GGSDbUjvfw=
 github.com/gospider007/kinds v0.0.0-20260824054539-a612e386b5ac h1:lJb+JuTFlDiG/5t+7/224eIg3gsLrGJ1igeARm2z2Fg=
 github.com/gospider007/kinds v0.0.0-20260824054539-a612e386b5ac/go.mod h1:75RS5JPKWcrHfr+7VCZxhdI5anNguHHGS/Y9HPWBqTw=
 github.com/gospider007/re v0.0.0-20260824054539-32823144d328 h1:2nJmbFr4WnHMy26A0GijYfAF80BNxoYEB1uKlCQV930=
